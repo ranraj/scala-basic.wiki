@@ -1,5 +1,6 @@
 * `val a = (j:Int) => i * i`
 * `def b = (j:Int) => i * i`
+
 Q ? What is the different between keeping lambda expression in the val and def.
 A : 
 When you assign lambda expression to val , you can only call the lambda expression using that reference (a)
@@ -8,6 +9,7 @@ But in the case of def you are creating function which return the function as re
 `def b = {`
 `(j:Int) => i * i`
 `}`
+
 One other advantage is you can get another set of parameter for the b's function and can have some other statement in the b's function block
 
 `def b(i:Int)={`
