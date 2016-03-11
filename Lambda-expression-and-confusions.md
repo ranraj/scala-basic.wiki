@@ -25,8 +25,6 @@ One more advantage is you can get another set of parameter for the b's function 
 `//a() is not going to return any function when it has negative value`
 `Console.println(a(-10))`
 
-result : 100
-
 `Console.println(b(10)) `
 `//a() is not going to return any function when it has negative value`
 `Console.println(b(-10))`
