@@ -8,7 +8,7 @@ When you assign lambda expression to val , you can only call the lambda expressi
 But in the case of def you are creating function which return the function as return at the last line
 
 `def b = {`
-`(i:Int) => i * i`
+      `(i:Int) => i * i`
 `}`
 
 One more advantage is you can get another set of parameter for the b's function and can have some other statement in the b's function block
@@ -17,7 +17,9 @@ One more advantage is you can get another set of parameter for the b's function 
 	`if (i > 0) `
 	   `(j:Int)=>i * j`
 `}`
+
 If we rewrite the (first line) val sample,
+
 `val a={`
 	`//if (i > 0) This condition check is not possible with this val`
 	`(j:Int)=>i * i`
