@@ -2,6 +2,7 @@
 * `def b = (i:Int) => i * i`
 
 Q ? What is the difference between keeping lambda expression in the val and def.
+
 A : 
 When you assign lambda expression to val , you can only call the lambda expression using that reference (a)
 But in the case of def you are creating function which return the function as return at the last line
@@ -16,16 +17,13 @@ One more advantage is you can get another set of parameter for the b's function 
 	`if (i > 0) `
 	   `(j:Int)=>i * j`
 `}`
-
+If we rewrite the (first line) val sample,
 `val a={`
-	`//if (i > 0) This condition check is not possible with function`
+	`//if (i > 0) This condition check is not possible with this val`
 	`(j:Int)=>i * i`
 `}`
-`Console.println(a(10)) `
-`//a() is not going to return any function when it has negative value`
-`Console.println(a(-10))`
 
 `Console.println(b(10)) `
-`//a() is not going to return any function when it has negative value`
+`//b() is not going to return any function when it has negative value`
 `Console.println(b(-10))`
 
